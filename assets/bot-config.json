@@ -1,0 +1,227 @@
+{
+ "character": {
+  "name": "Gus",
+  "role": "Contractor vetting coach",
+  "greeting": "Hi, I'm Gus. I help people check out bathroom contractors before they sign anything. Want the scorecard, or are you hiring for a parent?",
+  "bubble": "Checking out a contractor? I'm Gus. I can help.",
+  "colors": {
+   "skin": "#f1c9a5",
+   "hair": "#9a9a9a",
+   "outfit": "#0f4c5c",
+   "accent": "#e36414"
+  },
+  "hairStyle": "bald",
+  "accessory": "glasses",
+  "faceShape": "round"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/#quote-cta",
+ "quickReplies": [
+  "Hiring for my parent",
+  "3-day cancel rule",
+  "How much deposit?",
+  "Check a license",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "Hiring for my parent",
+  "3-day cancel rule",
+  "Check a license",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "cn-parent",
+   "patterns": [
+    "hiring for my parent",
+    "contractor for elderly parent",
+    "mom is hiring a contractor",
+    "protect my dad from a contractor"
+   ],
+   "answer": "Be at every sales visit, or on speakerphone, and agree that nobody signs on the first visit. Our <a href=\"/hiring-a-contractor-for-an-elderly-parent/\">guide to hiring for an elderly parent</a> covers pressure lines, the 3-day rule, deposits and who signs.",
+   "followups": [
+    "3-day cancel rule",
+    "Who should sign?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "cn-cooling",
+   "patterns": [
+    "3 day cancel rule",
+    "cooling off rule",
+    "cancel a contract signed at home",
+    "three day right to cancel"
+   ],
+   "answer": "Under the FTC's Cooling-Off Rule, many sales made at home can be canceled until midnight of the third business day, for a full refund. Saturdays count. See the details in our <a href=\"/hiring-a-contractor-for-an-elderly-parent/\">parent hiring guide</a> or at the <a href=\"https://consumer.ftc.gov/articles/buyers-remorse-ftcs-cooling-rule-may-help\">FTC</a>.",
+   "followups": [
+    "How much deposit?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "cn-sign",
+   "patterns": [
+    "who should sign",
+    "power of attorney contract",
+    "parent has dementia sign",
+    "sign for my mom"
+   ],
+   "answer": "If your parent makes their own decisions, they sign. If memory or judgment is a concern, talk with an elder law attorney about who has legal authority. Never sign without that authority, and never let anyone talk a parent into transferring a deed.",
+   "followups": [
+    "Hiring for my parent"
+   ]
+  },
+  {
+   "id": "cn-deposit",
+   "patterns": [
+    "how much deposit",
+    "down payment contractor",
+    "pay up front",
+    "deposit amount"
+   ],
+   "answer": "Keep it small. The FTC says not to pay the full price up front, and some states limit down payments (California caps most at $1,000 or 10%, whichever is less). Tie later payments to finished work.",
+   "followups": [
+    "Lien waivers?"
+   ]
+  },
+  {
+   "id": "cn-license",
+   "patterns": [
+    "check a license",
+    "contractor license lookup",
+    "is my contractor licensed",
+    "licensed contractor"
+   ],
+   "answer": "Look the business up yourself on your state contractor board, or your city or county if your state doesn't license general contractors. Step 1 of our <a href=\"/#scorecard\">10-point scorecard</a> explains.",
+   "followups": [
+    "Insurance certificate?"
+   ]
+  },
+  {
+   "id": "cn-insurance",
+   "patterns": [
+    "insurance certificate",
+    "proof of insurance",
+    "certificate of insurance",
+    "workers comp contractor"
+   ],
+   "answer": "Ask for a certificate of insurance sent by the contractor's agent, with you named as certificate holder, showing liability and workers' compensation.",
+   "followups": [
+    "Check a license"
+   ]
+  },
+  {
+   "id": "cn-lien",
+   "patterns": [
+    "lien waivers",
+    "lien on my house",
+    "mechanics lien"
+   ],
+   "answer": "A signed lien waiver with each payment shows the money reached the people who could otherwise put a lien on your home. Ask for one from the contractor and major suppliers.",
+   "followups": [
+    "How much deposit?"
+   ]
+  },
+  {
+   "id": "cn-redflags",
+   "patterns": [
+    "red flags",
+    "signs of a scam",
+    "contractor scam",
+    "pressure sales"
+   ],
+   "answer": "Watch for door knockers who are \"in the area,\" today-only prices, cash only, asking you to pull the permit, and pushing their own lender. See our <a href=\"/#flags\">red flags</a> and the pressure-line table in the <a href=\"/hiring-a-contractor-for-an-elderly-parent/\">parent guide</a>.",
+   "followups": [
+    "3-day cancel rule"
+   ]
+  },
+  {
+   "id": "cn-bids",
+   "patterns": [
+    "compare bids",
+    "how many quotes",
+    "three quotes",
+    "bid comparison"
+   ],
+   "answer": "Get three written, itemized bids and compare them line by line with our <a href=\"/#compare\">3-bid sheet</a>. The gaps tell you more than the totals.",
+   "followups": [
+    "Red flags"
+   ]
+  },
+  {
+   "id": "cn-permit",
+   "patterns": [
+    "who pulls the permit",
+    "do i need a permit",
+    "permit for bathroom remodel"
+   ],
+   "answer": "Usually yes when plumbing, wiring, ventilation or walls change. The contractor should pull it in their own name. The FTC lists asking you to get the permit as a warning sign.",
+   "followups": [
+    "Check a license"
+   ]
+  },
+  {
+   "id": "cn-access",
+   "patterns": [
+    "accessible bathroom details",
+    "grab bar backing",
+    "threshold height",
+    "wheelchair bathroom contractor"
+   ],
+   "answer": "Put the access details in writing: entry height in inches, seat, grab bars and their backing, handheld shower, valve type and door width. The table in our <a href=\"/hiring-a-contractor-for-an-elderly-parent/\">parent guide</a> lists them.",
+   "followups": [
+    "Hiring for my parent"
+   ]
+  },
+  {
+   "id": "cn-wrong",
+   "patterns": [
+    "something went wrong",
+    "contractor ripped us off",
+    "file a complaint",
+    "report a contractor"
+   ],
+   "answer": "First check whether you're still inside the 3-day cancel window. Then write to the company by certified mail, and if that fails, contact your state attorney general or report to <a href=\"https://reportfraud.ftc.gov/\">ReportFraud.ftc.gov</a>.",
+   "followups": [
+    "3-day cancel rule"
+   ]
+  },
+  {
+   "id": "cn-cost",
+   "patterns": [
+    "how much does a bathroom remodel cost",
+    "average bathroom remodel cost",
+    "remodel price"
+   ],
+   "answer": "Published 2026 averages land around $12,000 to $16,500, with wide ranges by scope. See the sources in our <a href=\"/#costs\">cost section</a>. Accessible tubs and showers from Aging Safely Baths are quoted free: {phone}.",
+   "followups": [
+    "Compare bids"
+   ]
+  },
+  {
+   "id": "cn-who",
+   "patterns": [
+    "who runs this site",
+    "are you a contractor",
+    "who will call me"
+   ],
+   "answer": "This guide is published by Eye To Ad Media, a Denver marketing company. We aren't a contractor. If you ask for a quote, we call you, then pass your request to Aging Safely Baths or one other contractor you approve.",
+   "followups": [
+    "Talk to a person"
+   ]
+  },
+  {
+   "id": "cn-financing",
+   "patterns": [
+    "contractor financing",
+    "loan for remodel",
+    "home equity loan contractor"
+   ],
+   "answer": "Compare any contractor financing with your own bank or credit union, read the total cost, and be wary of anything that uses the house as collateral. The FTC warns some scams set up costly home equity loans.",
+   "followups": [
+    "How much deposit?"
+   ]
+  }
+ ]
+}

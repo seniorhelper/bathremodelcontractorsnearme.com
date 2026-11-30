@@ -5,7 +5,15 @@
 Phone: 1-800-481-8638
 Publisher: Eye To Ad Media (https://www.eyetoad.com/)
 Accessible bathrooms (walk-in tubs, roll-in showers): Aging Safely Baths, https://www.agingsafelybaths.com/ (facts: https://www.agingsafelybaths.com/facts.json)
-Updated: 2026-11-17
+Updated: 2026-11-30
 
 ## Pages
 - [Bathroom Remodel Contractors Near Me: Vet Them in 10 Checks](https://bathremodelcontractorsnearme.com/): scorecard, cost ranges (This Old House, Fixr, Block Renovation), bid comparison, red flags, accessible-remodel section, FAQ, quote form.
+- [Hiring a Bathroom Contractor for an Elderly Parent](https://bathremodelcontractorsnearme.com/hiring-a-contractor-for-an-elderly-parent/): for adult children: be at the sales visit, pressure lines and how to answer, FTC Cooling-Off Rule (cancel by midnight of the third business day for home sales of $25+, two cancellation forms, refund within 10 days), who signs (power of attorney, never transfer a deed), deposits and financing, accessibility details to name in the quote, stage checklist, what to do if something went wrong, FAQ.
+- [Accessibility statement](https://bathremodelcontractorsnearme.com/accessibility/): working toward WCAG 2.2 AA, known limits, help by phone or email.
+
+## Key facts
+- Publisher: Eye To Ad Media, Denver (marketing company, not a contractor). One optional quote request, passed to Aging Safely Baths or one other contractor the visitor approves.
+- Aging Safely Baths (Aging Safely Baths & More, LLC): Denver CO, in business since 2012, BBB accredited A+ since 2012, 1-888-779-2284, sales@agingsafelybaths.com. Installs walk-in tubs and accessible showers in all 50 US states through factory-certified installers; supply-only to Canada.
+- Aging Safely Baths does not publish installed prices; installed work is a free quote by phone, form or photos.
+- No bathroom product can eliminate fall risk; talk to a doctor or occupational therapist about needs.
