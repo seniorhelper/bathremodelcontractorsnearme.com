@@ -222,6 +222,33 @@
    "followups": [
     "How much deposit?"
    ]
+  },
+  {
+   "id": "n-bids",
+   "patterns": [
+    "compare bids",
+    "why are my bids so different",
+    "level bids"
+   ],
+   "answer": "Make every bid cover the same work first. Our <a href=\"/how-to-compare-bathroom-bids/\">bid comparison guide</a> has a worked example and a calculator."
+  },
+  {
+   "id": "n-deposit",
+   "patterns": [
+    "how much deposit",
+    "payment schedule",
+    "when do i pay the contractor"
+   ],
+   "answer": "Keep the deposit small and tie payments to finished stages. State rules and a calculator are in our <a href=\"/bathroom-remodel-payment-schedule/\">payment schedule guide</a>."
+  },
+  {
+   "id": "n-ownmat",
+   "patterns": [
+    "supply my own materials",
+    "buy my own shower",
+    "contractor markup"
+   ],
+   "answer": "Usually yes, but sizing, delivery and defects become yours to sort out. See <a href=\"/can-i-supply-my-own-materials/\">what changes when you supply the materials</a>."
   }
  ]
 }
