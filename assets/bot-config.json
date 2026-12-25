@@ -93,7 +93,7 @@
     "is my contractor licensed",
     "licensed contractor"
    ],
-   "answer": "Look the business up yourself on your state contractor board, or your city or county if your state doesn't license general contractors. Step 1 of our <a href=\"/#scorecard\">10-point scorecard</a> explains.",
+   "answer": "Look the business up yourself on your state contractor board, or your city or county building department if there is no state lookup. Our <a href=\"/contractor-license-lookup-by-state/\">state license page</a> has the official links.",
    "followups": [
     "Insurance certificate?"
    ]
@@ -106,7 +106,7 @@
     "certificate of insurance",
     "workers comp contractor"
    ],
-   "answer": "Ask for a certificate of insurance sent by the contractor's agent, with you named as certificate holder, showing liability and workers' compensation.",
+   "answer": "Ask for a certificate of insurance sent by the contractor's agent, with you named as certificate holder, showing liability and workers' compensation. Then <a href=\"/contractor-certificate-of-insurance/\">check it against your contract</a>.",
    "followups": [
     "Check a license"
    ]
@@ -118,7 +118,7 @@
     "lien on my house",
     "mechanics lien"
    ],
-   "answer": "A signed lien waiver with each payment shows the money reached the people who could otherwise put a lien on your home. Ask for one from the contractor and major suppliers.",
+   "answer": "A signed lien waiver with each payment shows the money reached the people who could otherwise put a lien on your home. Ask for one from the contractor and major suppliers. See <a href=\"/lien-waiver-for-homeowners/\">which form to use</a>.",
    "followups": [
     "How much deposit?"
    ]
@@ -144,7 +144,7 @@
     "three quotes",
     "bid comparison"
    ],
-   "answer": "Get three written, itemized bids and compare them line by line with our <a href=\"/#compare\">3-bid sheet</a>. The gaps tell you more than the totals.",
+   "answer": "Get three written, itemized bids and compare them line by line. Start with the <a href=\"/bid-checker/\">bid checker</a>; it lists what a bid left out.",
    "followups": [
     "Red flags"
    ]

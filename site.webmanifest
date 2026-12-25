@@ -20,11 +20,11 @@
     }
   ],
   "name": "Bath Remodel Contractors Near Me",
-  "short_name": "Bath Remodel Contractors Near ",
+  "short_name": "Bid Check",
   "id": "/",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "background_color": "#ffffff",
-  "theme_color": "#0f4c5c"
+  "theme_color": "#ffc72e"
 }

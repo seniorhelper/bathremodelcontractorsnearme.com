@@ -1,0 +1,3 @@
+Archivo: copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo). SIL Open Font License 1.1, https://openfontlicense.org
+Handwriting in the hero picture: Caveat Brush, SIL Open Font License 1.1. Sample bid type: IBM Plex Sans, Courier Prime, Archivo, SIL Open Font License 1.1.
+The workbench, bids and loupe pictures are original 3D renders made for this site.

@@ -5,9 +5,14 @@
 Phone: 1-800-481-8638
 Publisher: Eye To Ad Media (https://www.eyetoad.com/)
 Accessible bathrooms (walk-in tubs, roll-in showers): Aging Safely Baths, https://www.agingsafelybaths.com/ (facts: https://www.agingsafelybaths.com/facts.json)
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 ## Pages
+- [Bid checker](https://bathremodelcontractorsnearme.com/bid-checker/): paste a bid, see which of 14 lines are clear, vague or missing, and copy the questions to send back. Runs in the browser.
+- [Contractor license lookup by state](https://bathremodelcontractorsnearme.com/contractor-license-lookup-by-state/): official state pages, last checked December 2026, with "not confirmed" where we could not confirm one.
+- [How to verify a contractor's insurance](https://bathremodelcontractorsnearme.com/contractor-certificate-of-insurance/): certificate checker and a script for calling the agent.
+- [Lien waivers for homeowners](https://bathremodelcontractorsnearme.com/lien-waiver-for-homeowners/): conditional or unconditional, progress or final, matched to a five-payment job.
+- [Bathroom remodel contract checklist](https://bathremodelcontractorsnearme.com/bathroom-remodel-contract-checklist/): 16 clauses and a change order builder.
 - [Bathroom Remodel Contractors Near Me: Vet Them in 10 Checks](https://bathremodelcontractorsnearme.com/): scorecard, cost ranges (This Old House, Fixr, Block Renovation), bid comparison, red flags, accessible-remodel section, FAQ, quote form.
 - [How to Compare Bathroom Remodel Bids](https://bathremodelcontractorsnearme.com/how-to-compare-bathroom-bids/): bid leveling with a worked example (made-up numbers) and calculator, vague phrases to question, what to send every bidder.
 - [Bathroom Remodel Payment Schedule](https://bathremodelcontractorsnearme.com/bathroom-remodel-payment-schedule/): five-stage milestone schedule and calculator; deposit rules for California, Nevada, Maryland, Maine, Pennsylvania and New York with sources; why made-to-order products ask for larger deposits.
@@ -17,6 +22,6 @@ Updated: 2026-12-23
 
 ## Key facts
 - Publisher: Eye To Ad Media, Denver (marketing company, not a contractor). One optional quote request, passed to Aging Safely Baths or one other contractor the visitor approves.
-- Aging Safely Baths (Aging Safely Baths & More, LLC): Denver CO, founded in 2011, BBB accredited A+ since 2012, 1-888-779-2284, sales@agingsafelybaths.com. Installs walk-in tubs and accessible showers in all 50 US states through factory-certified installers; supply-only to Canada.
+- Aging Safely Baths (Aging Safely Baths & More, LLC): Denver CO, in business since 2012, BBB accredited A+, 1-888-779-2284. Installs walk-in tubs and accessible showers in all 50 US states through factory-certified installers; supply-only to Canada.
 - Aging Safely Baths does not publish installed prices; installed work is a free quote by phone, form or photos.
 - No bathroom product can eliminate fall risk; talk to a doctor or occupational therapist about needs.
